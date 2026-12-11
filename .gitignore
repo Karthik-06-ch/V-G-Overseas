@@ -1,0 +1,5 @@
+# Local-only large video & extracted frame artifacts
+reference/frames/
+reference/*.mp4
+.DS_Store
+Thumbs.db
