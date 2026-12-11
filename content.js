@@ -52,6 +52,12 @@ window.SITE_CONTENT = {
       "Clear admissions advisory for the UK, Canada, Australia and Germany, alongside dedicated UK tourist visa assistance from V&G Overseas Education.",
     primaryCta: "Chat on WhatsApp",
     secondaryCta: "Call now",
+    image: {
+      src: "images/hero.webp",
+      width: 2048,
+      height: 1152,
+      alt: "Study desk with laptop, green notebook and brass globe beside a sunlit window (Illustrative photo, not our office)"
+    },
     sideCard: {
       status: "Open today until 6 PM",
       title: "Visit our Meerut Cantt office",
@@ -103,7 +109,13 @@ window.SITE_CONTENT = {
         title: "Study abroad counselling and admissions advisory",
         description:
           "One-to-one counselling to shortlist courses and destinations across the UK, Canada, Australia and Germany, followed by structured application and document support.",
-        tags: ["Course shortlisting", "Admissions advisory", "Document support"]
+        tags: ["Course shortlisting", "Admissions advisory", "Document support"],
+        image: {
+          src: "images/service-study.webp",
+          width: 1792,
+          height: 1344,
+          alt: "World map, open notebook and laptop arranged for study planning (Illustrative photo, not our office)"
+        }
       },
       {
         number: "02.",
@@ -111,7 +123,13 @@ window.SITE_CONTENT = {
         title: "UK tourist visa assistance",
         description:
           "Practical assistance for UK visitor visa applicants in Meerut, helping organise supporting documents and prepare a clear, accurate visa submission.",
-        tags: ["UK visitor visa", "Document checklist", "Filing guidance"]
+        tags: ["UK visitor visa", "Document checklist", "Filing guidance"],
+        image: {
+          src: "images/service-visa.webp",
+          width: 1792,
+          height: 1344,
+          alt: "Dark green expanding document folder, passport booklet and stationery (Illustrative photo, not our office)"
+        }
       }
     ]
   },
@@ -126,25 +144,49 @@ window.SITE_CONTENT = {
         name: "United Kingdom",
         badge: "Primary focus",
         line: "Core focus for both UK university admissions advisory and UK tourist visa assistance.",
-        featured: true
+        featured: true,
+        image: {
+          src: "images/dest-uk.webp",
+          width: 1408,
+          height: 1760,
+          alt: "Tower Bridge over the River Thames in London mist (Illustrative photo, not our office)"
+        }
       },
       {
         name: "Canada",
         badge: "Study abroad",
         line: "Study abroad counselling for Canadian college and university course applications.",
-        featured: false
+        featured: false,
+        image: {
+          src: "images/dest-canada.webp",
+          width: 1408,
+          height: 1760,
+          alt: "Toronto skyline and CN Tower seen across the water at dusk (Illustrative photo, not our office)"
+        }
       },
       {
         name: "Australia",
         badge: "Study abroad",
         line: "Admissions advisory and application guidance for Australian study programmes.",
-        featured: false
+        featured: false,
+        image: {
+          src: "images/dest-australia.webp",
+          width: 1408,
+          height: 1760,
+          alt: "Sydney Opera House beside calm harbour water in warm morning light (Illustrative photo, not our office)"
+        }
       },
       {
         name: "Germany",
         badge: "Study abroad",
         line: "Course shortlisting and admissions support for higher education in Germany.",
-        featured: false
+        featured: false,
+        image: {
+          src: "images/dest-germany.webp",
+          width: 1408,
+          height: 1760,
+          alt: "Heidelberg Old Bridge and hillside castle in soft mist (Illustrative photo, not our office)"
+        }
       }
     ]
   },

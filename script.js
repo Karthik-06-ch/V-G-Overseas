@@ -102,6 +102,15 @@
       setText("hero-subtitle", content.hero.subtitle);
       setText("hero-primary-cta-label", content.hero.primaryCta);
       setText("hero-secondary-cta-label", content.hero.secondaryCta);
+      if (content.hero.image) {
+        const heroImg = document.getElementById("hero-bg-img");
+        if (heroImg) {
+          heroImg.src = content.hero.image.src;
+          heroImg.width = content.hero.image.width;
+          heroImg.height = content.hero.image.height;
+          heroImg.alt = content.hero.image.alt;
+        }
+      }
       if (content.hero.sideCard) {
         setText("hero-card-status", content.hero.sideCard.status);
         setText("hero-card-title", content.hero.sideCard.title);
@@ -179,11 +188,17 @@
             const tagsHtml = (item.tags || [])
               .map((tag) => `<span class="service-tag">${escapeHtml(tag)}</span>`)
               .join("");
+            const imgHtml = item.image
+              ? `<img src="${escapeHtml(item.image.src)}" width="${Number(item.image.width)}" height="${Number(item.image.height)}" alt="${escapeHtml(item.image.alt)}" loading="lazy" decoding="async">`
+              : "";
             return `
             <article class="service-card ${variantClass}">
-              <div class="service-card-top">
-                <span class="service-icon-circle" aria-hidden="true">${icons[idx % icons.length]}</span>
-                <span class="service-num">${escapeHtml(item.number)}</span>
+              <div class="service-media">
+                ${imgHtml}
+                <div class="service-card-top">
+                  <span class="service-icon-circle" aria-hidden="true">${icons[idx % icons.length]}</span>
+                  <span class="service-num">${escapeHtml(item.number)}</span>
+                </div>
               </div>
               <div class="service-card-body">
                 <h3>${escapeHtml(item.title)}</h3>
@@ -205,10 +220,17 @@
       const countriesGrid = document.getElementById("countries-grid");
       if (countriesGrid && Array.isArray(content.countriesSection.items)) {
         countriesGrid.innerHTML = content.countriesSection.items
-          .map(
-            (c) => `
+          .map((c) => {
+            const imgHtml = c.image
+              ? `<img src="${escapeHtml(c.image.src)}" width="${Number(c.image.width)}" height="${Number(c.image.height)}" alt="${escapeHtml(c.image.alt)}" loading="lazy" decoding="async">`
+              : "";
+            return `
             <article class="country-col ${c.featured ? "country-col--featured" : ""}">
-              <span class="country-badge">${escapeHtml(c.badge)}</span>
+              <div class="country-media">
+                ${imgHtml}
+                <div class="country-media-overlay" aria-hidden="true"></div>
+                <span class="country-badge">${escapeHtml(c.badge)}</span>
+              </div>
               <h3 class="country-name">${escapeHtml(c.name)}</h3>
               <p class="country-line">${escapeHtml(c.line)}</p>
               <a href="#contact" class="country-arrow-btn ${c.featured ? "country-arrow-btn--lime" : ""}" data-select-country="${escapeHtml(c.name)}" aria-label="Enquire about ${escapeHtml(c.name)}">
@@ -216,8 +238,8 @@
                   <path d="M5 12h14M13 6l6 6-6 6"/>
                 </svg>
               </a>
-            </article>`
-          )
+            </article>`;
+          })
           .join("");
       }
     }
@@ -435,6 +457,20 @@
     });
   }
 
+  function setupImageFallbacks() {
+    document.addEventListener(
+      "error",
+      (event) => {
+        const target = event.target;
+        if (target && target.tagName === "IMG") {
+          target.classList.add("is-img-fallback");
+        }
+      },
+      true
+    );
+  }
+
+  setupImageFallbacks();
   hydrateFromContent();
   setupThemeToggle();
   setupMobileMenu();

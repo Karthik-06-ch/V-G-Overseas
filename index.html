@@ -131,43 +131,17 @@
     <!-- Hero Section -->
     <section class="page-frame hero-section" id="top">
       <div class="hero-card">
-        <!-- Atmospheric SVG Landscape Artwork (non-photographic, zero external/Maps images) -->
-        <svg class="hero-backdrop-svg" viewBox="0 0 1600 840" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Stylised rolling green hills and horizon backdrop representing study journeys">
-          <defs>
-            <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stop-color="#6A776E"/>
-              <stop offset="46%" stop-color="#485B4F"/>
-              <stop offset="100%" stop-color="#13261A"/>
-            </linearGradient>
-            <radialGradient id="sunMist" cx="56%" cy="34%" r="52%">
-              <stop offset="0%" stop-color="#CAFC6E" stop-opacity="0.22"/>
-              <stop offset="55%" stop-color="#7EA684" stop-opacity="0.1"/>
-              <stop offset="100%" stop-color="#112117" stop-opacity="0"/>
-            </radialGradient>
-            <linearGradient id="hillBack" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#385641"/>
-              <stop offset="100%" stop-color="#1D3826"/>
-            </linearGradient>
-            <linearGradient id="hillMid" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#284A32"/>
-              <stop offset="100%" stop-color="#13291B"/>
-            </linearGradient>
-            <linearGradient id="hillFront" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#1D3C27"/>
-              <stop offset="100%" stop-color="#0B1910"/>
-            </linearGradient>
-          </defs>
-          <rect width="1600" height="840" fill="url(#skyGrad)"/>
-          <rect width="1600" height="840" fill="url(#sunMist)"/>
-          <path d="M0,490 C320,410 640,450 960,415 C1240,385 1440,360 1600,395 L1600,840 L0,840 Z" fill="url(#hillBack)"/>
-          <path d="M0,565 C280,500 580,540 880,495 C1180,450 1380,475 1600,450 L1600,840 L0,840 Z" fill="url(#hillMid)"/>
-          <path d="M0,655 C340,610 640,660 980,615 C1260,578 1450,595 1600,565 L1600,840 L0,840 Z" fill="url(#hillFront)"/>
-          <path d="M980,840 C1030,725 1130,660 1230,585" fill="none" stroke="rgba(202,252,110,0.16)" stroke-width="5"/>
-          <path d="M1015,840 C1065,730 1165,665 1260,590" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
-          <!-- Subtle compass/globe linework -->
-          <circle cx="885" cy="315" r="145" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1.2"/>
-          <circle cx="885" cy="315" r="210" fill="none" stroke="rgba(202,252,110,0.08)" stroke-width="1"/>
-        </svg>
+        <img
+          id="hero-bg-img"
+          class="hero-bg-img"
+          src="images/hero.webp"
+          width="2048"
+          height="1152"
+          alt="Study desk with laptop, green notebook and brass globe beside a sunlit window (Illustrative photo, not our office)"
+          loading="eager"
+          decoding="async"
+          fetchpriority="high"
+        >
         <div class="hero-scrim" aria-hidden="true"></div>
 
         <div class="hero-content">
@@ -294,14 +268,24 @@
       <div class="services-grid" id="services-grid">
         <!-- Rendered from content.js with fallback -->
         <article class="service-card service-card--sage">
-          <div class="service-card-top">
-            <span class="service-icon-circle" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
-                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
-              </svg>
-            </span>
-            <span class="service-num">01.</span>
+          <div class="service-media">
+            <img
+              src="images/service-study.webp"
+              width="1792"
+              height="1344"
+              alt="World map, open notebook and laptop arranged for study planning (Illustrative photo, not our office)"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="service-card-top">
+              <span class="service-icon-circle" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </span>
+              <span class="service-num">01.</span>
+            </div>
           </div>
           <div class="service-card-body">
             <h3>Study abroad counselling and admissions advisory</h3>
@@ -315,14 +299,24 @@
         </article>
 
         <article class="service-card service-card--forest">
-          <div class="service-card-top">
-            <span class="service-icon-circle" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="4" width="18" height="16" rx="2"/>
-                <path d="M7 8h4M7 12h10M7 16h6"/>
-              </svg>
-            </span>
-            <span class="service-num">02.</span>
+          <div class="service-media">
+            <img
+              src="images/service-visa.webp"
+              width="1792"
+              height="1344"
+              alt="Dark green expanding document folder, passport booklet and stationery (Illustrative photo, not our office)"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="service-card-top">
+              <span class="service-icon-circle" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2"/>
+                  <path d="M7 8h4M7 12h10M7 16h6"/>
+                </svg>
+              </span>
+              <span class="service-num">02.</span>
+            </div>
           </div>
           <div class="service-card-body">
             <h3>UK tourist visa assistance</h3>
@@ -363,63 +357,106 @@
         <div class="dark-artwork-scrim" aria-hidden="true"></div>
 
         <div class="dark-artwork-inner">
-          <div class="dark-artwork-top">
-            <p class="eyebrow eyebrow--light" id="countries-eyebrow">(03) DESTINATIONS</p>
-            <h2 class="dark-artwork-heading">
-              <span id="countries-heading-start">UK first, alongside</span>
-              <span class="muted-light-span" id="countries-heading-muted">Canada, Australia and Germany.</span>
-            </h2>
+          <div class="dark-artwork-header-row">
+            <div class="dark-artwork-top">
+              <p class="eyebrow eyebrow--light" id="countries-eyebrow">(03) DESTINATIONS</p>
+              <h2 class="dark-artwork-heading">
+                <span id="countries-heading-start">UK first, alongside</span>
+                <span class="muted-light-span" id="countries-heading-muted">Canada, Australia and Germany.</span>
+              </h2>
+            </div>
+            <p class="dark-artwork-footnote" id="countries-footnote">Destination scope offered by V&amp;G Overseas Education, Meerut.</p>
           </div>
 
-          <div class="dark-artwork-bottom">
-            <p class="dark-artwork-footnote" id="countries-footnote">Destination scope offered by V&amp;G Overseas Education, Meerut.</p>
-
-            <div class="countries-columns" id="countries-grid">
-              <!-- Populated from content.js -->
-              <article class="country-col country-col--featured">
+          <div class="countries-columns" id="countries-grid">
+            <!-- Populated from content.js -->
+            <article class="country-col country-col--featured">
+              <div class="country-media">
+                <img
+                  src="images/dest-uk.webp"
+                  width="1408"
+                  height="1760"
+                  alt="Tower Bridge over the River Thames in London mist (Illustrative photo, not our office)"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <div class="country-media-overlay" aria-hidden="true"></div>
                 <span class="country-badge">Primary focus</span>
-                <h3 class="country-name">United Kingdom</h3>
-                <p class="country-line">Core focus for both UK university admissions advisory and UK tourist visa assistance.</p>
-                <a href="#contact" class="country-arrow-btn country-arrow-btn--lime" aria-label="Enquire about United Kingdom">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M5 12h14M13 6l6 6-6 6"/>
-                  </svg>
-                </a>
-              </article>
+              </div>
+              <h3 class="country-name">United Kingdom</h3>
+              <p class="country-line">Core focus for both UK university admissions advisory and UK tourist visa assistance.</p>
+              <a href="#contact" class="country-arrow-btn country-arrow-btn--lime" aria-label="Enquire about United Kingdom">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6"/>
+                </svg>
+              </a>
+            </article>
 
-              <article class="country-col">
+            <article class="country-col">
+              <div class="country-media">
+                <img
+                  src="images/dest-canada.webp"
+                  width="1408"
+                  height="1760"
+                  alt="Toronto skyline and CN Tower seen across the water at dusk (Illustrative photo, not our office)"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <div class="country-media-overlay" aria-hidden="true"></div>
                 <span class="country-badge">Study abroad</span>
-                <h3 class="country-name">Canada</h3>
-                <p class="country-line">Study abroad counselling for Canadian college and university course applications.</p>
-                <a href="#contact" class="country-arrow-btn" aria-label="Enquire about Canada">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M5 12h14M13 6l6 6-6 6"/>
-                  </svg>
-                </a>
-              </article>
+              </div>
+              <h3 class="country-name">Canada</h3>
+              <p class="country-line">Study abroad counselling for Canadian college and university course applications.</p>
+              <a href="#contact" class="country-arrow-btn" aria-label="Enquire about Canada">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6"/>
+                </svg>
+              </a>
+            </article>
 
-              <article class="country-col">
+            <article class="country-col">
+              <div class="country-media">
+                <img
+                  src="images/dest-australia.webp"
+                  width="1408"
+                  height="1760"
+                  alt="Sydney Opera House beside calm harbour water in warm morning light (Illustrative photo, not our office)"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <div class="country-media-overlay" aria-hidden="true"></div>
                 <span class="country-badge">Study abroad</span>
-                <h3 class="country-name">Australia</h3>
-                <p class="country-line">Admissions advisory and application guidance for Australian study programmes.</p>
-                <a href="#contact" class="country-arrow-btn" aria-label="Enquire about Australia">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M5 12h14M13 6l6 6-6 6"/>
-                  </svg>
-                </a>
-              </article>
+              </div>
+              <h3 class="country-name">Australia</h3>
+              <p class="country-line">Admissions advisory and application guidance for Australian study programmes.</p>
+              <a href="#contact" class="country-arrow-btn" aria-label="Enquire about Australia">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6"/>
+                </svg>
+              </a>
+            </article>
 
-              <article class="country-col">
+            <article class="country-col">
+              <div class="country-media">
+                <img
+                  src="images/dest-germany.webp"
+                  width="1408"
+                  height="1760"
+                  alt="Heidelberg Old Bridge and hillside castle in soft mist (Illustrative photo, not our office)"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <div class="country-media-overlay" aria-hidden="true"></div>
                 <span class="country-badge">Study abroad</span>
-                <h3 class="country-name">Germany</h3>
-                <p class="country-line">Course shortlisting and admissions support for higher education in Germany.</p>
-                <a href="#contact" class="country-arrow-btn" aria-label="Enquire about Germany">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M5 12h14M13 6l6 6-6 6"/>
-                  </svg>
-                </a>
-              </article>
-            </div>
+              </div>
+              <h3 class="country-name">Germany</h3>
+              <p class="country-line">Course shortlisting and admissions support for higher education in Germany.</p>
+              <a href="#contact" class="country-arrow-btn" aria-label="Enquire about Germany">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6"/>
+                </svg>
+              </a>
+            </article>
           </div>
         </div>
       </div>
